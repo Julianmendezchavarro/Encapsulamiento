@@ -23,8 +23,6 @@ public class CuentaBancaria{
         saldo -= monto;
     }
 
-
-
     public double getSaldo() {
         return saldo;
     }
