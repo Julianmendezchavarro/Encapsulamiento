@@ -7,15 +7,15 @@ public class CuentaBancaria{
     }
 
     public void depositar(double monto) {
-        if (monto <= 1000) {
-            throw new IllegalArgumentException("El monto debe ser mayor a $ 1000");
+        if (monto <= 0) {
+            throw new IllegalArgumentException("el monto a depositar debe ser positivo");
         }
         saldo += monto;
     }
 
     public void retirar(double monto) {
-        if (monto <= 1000) {
-            throw new IllegalArgumentException("El monto minimo a retirar es $ 1000.");
+        if (monto <= 0) {
+            throw new IllegalArgumentException("El monto a retirar debe ser positivo.");
         }
         if (monto > saldo) {
             throw new IllegalArgumentException("Fondos insuficientes. Saldo disponible: " + saldo);
